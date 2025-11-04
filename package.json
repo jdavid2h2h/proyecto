@@ -1,0 +1,16 @@
+{
+  "name": "proyecto",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "watch": "ng build --watch --configuration development",
+    "test": "ng test",
+    "dev:ssr": "ng run proyecto:serve-ssr",
+    "build:ssr": "ng build && ng run proyecto:server",
+    "serve:ssr:proyecto": "node dist/proyecto/server/server.mjs"
+  }
+}
+
